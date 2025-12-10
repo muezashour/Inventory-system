@@ -14,7 +14,7 @@
     "@stackframe/stack": "^2.8.47",
     "fast-check": "^4.3.0",
     "lucide-react": "^0.552.0",
-    "next": "16.0.0",
+    "next": "16.0.7",
     "react": "19.2.0",
     "react-dom": "19.2.0",
     "recharts": "^3.3.0",
